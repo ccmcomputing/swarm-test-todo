@@ -24,7 +24,10 @@ Create a simple but polished TODO application as a single `index.html` file with
 
 ## Acceptance Criteria
 
-- [ ] `index.html` exists in the project root
-- [ ] All 5 features above are implemented
-- [ ] App looks polished and modern
-- [ ] No external dependencies (pure HTML/CSS/JS)
+- [x] `index.html` exists in the project root
+- [x] All 5 features above are implemented
+- [x] App looks polished and modern
+- [x] No external dependencies (pure HTML/CSS/JS)
+
+Status: completed
+Assigned: 2026-05-04T21:19:42Z
