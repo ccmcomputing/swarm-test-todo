@@ -1,6 +1,6 @@
 # Swarm Test — TODO App
 
-A minimal TODO application used to test the [dev-team](https://github.com/ccmcomputing/dev-team) AI swarm orchestrator.
+A full-stack TODO application used to test the [dev-team](https://github.com/ccmcomputing/dev-team) AI swarm orchestrator.
 
 ## Purpose
 
@@ -8,8 +8,9 @@ This repo exists as a **test target** for the AI Dev Swarm. Issues placed in `.i
 
 ## Tech Stack
 
-- HTML / CSS / JavaScript (vanilla — no frameworks)
-- Single `index.html` file
+- **Backend:** Node.js + Express REST API
+- **Frontend:** HTML / CSS / JavaScript (vanilla — no frameworks)
+- **Database:** JSON file storage (no external DB required)
 
 ## How It Works
 
